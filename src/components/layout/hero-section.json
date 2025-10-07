@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_layout_hero_sections",
+  "info": {
+    "displayName": "heroSection"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "heroslider": {
+      "type": "component",
+      "component": "layout.ads-banner",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

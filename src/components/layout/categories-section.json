@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_layout_categories_sections",
+  "info": {
+    "displayName": "categoriesSection"
+  },
+  "options": {},
+  "attributes": {
+    "sectionTitle": {
+      "type": "string"
+    },
+    "categories": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::category.category"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_layout_ads_banners",
+  "info": {
+    "displayName": "ads-slider"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "ads_banners": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::ads-banner.ads-banner"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_layout_footers",
+  "info": {
+    "displayName": "footer"
+  },
+  "options": {},
+  "attributes": {
+    "logoText": {
+      "type": "component",
+      "component": "components.cta",
+      "repeatable": false
+    },
+    "footerCopyText": {
+      "type": "string",
+      "default": "Jaras © 2025 All rights reserved"
+    },
+    "socialLinks": {
+      "type": "component",
+      "component": "components.cta",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
