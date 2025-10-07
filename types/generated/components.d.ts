@@ -15,13 +15,10 @@ export interface ComponentsCta extends Struct.ComponentSchema {
 export interface LayoutAdsBanner extends Struct.ComponentSchema {
   collectionName: 'components_layout_ads_banners';
   info: {
-    displayName: 'ads-slider';
+    displayName: 'silder';
   };
   attributes: {
-    ads_banners: Schema.Attribute.Relation<
-      'oneToMany',
-      'api::ads-banner.ads-banner'
-    >;
+    banners: Schema.Attribute.Relation<'oneToMany', 'api::banner.banner'>;
     name: Schema.Attribute.String;
   };
 }
@@ -74,6 +71,7 @@ export interface LayoutHeroSection extends Struct.ComponentSchema {
     heading: Schema.Attribute.String;
     heroslider: Schema.Attribute.Component<'layout.ads-banner', false>;
     image: Schema.Attribute.Media<'images'>;
+    slider: Schema.Attribute.Component<'layout.ads-banner', false>;
   };
 }
 

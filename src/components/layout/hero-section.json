@@ -22,6 +22,11 @@
       "type": "component",
       "component": "layout.ads-banner",
       "repeatable": false
+    },
+    "slider": {
+      "type": "component",
+      "component": "layout.ads-banner",
+      "repeatable": false
     }
   },
   "config": {}
