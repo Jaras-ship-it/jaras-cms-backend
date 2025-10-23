@@ -20,6 +20,9 @@
     },
     "target": {
       "type": "string"
+    },
+    "title": {
+      "type": "string"
     }
   }
 }

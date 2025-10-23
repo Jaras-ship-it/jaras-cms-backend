@@ -89,6 +89,12 @@
       "relation": "manyToMany",
       "target": "api::product.product",
       "inversedBy": "suppliers"
+    },
+    "categories": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::category.category",
+      "mappedBy": "suppliers"
     }
   }
 }
