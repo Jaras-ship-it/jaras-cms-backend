@@ -11,6 +11,9 @@
   },
   "pluginOptions": {},
   "attributes": {
+    "title": {
+      "type": "string"
+    },
     "image": {
       "type": "media",
       "multiple": false,
@@ -19,9 +22,6 @@
       ]
     },
     "target": {
-      "type": "string"
-    },
-    "title": {
       "type": "string"
     }
   }
